@@ -1,45 +1,39 @@
 # German Companies in India 🇩🇪 🇮🇳
 
-A community-maintained, **source-verified, text-only** directory of German companies with a documented presence in India.
+**Directory entries: 19 | Updated: 23 December 2026**
 
-**Last research check:** 23 December 2026  
-**Scope:** German-headquartered groups and their Indian subsidiaries; one company group per row, with locations supported by linked official sources. Locations are **not** an exhaustive list of offices.  
-**Important:** This is a curated starting list, **not** a directory of all 2,000+ German companies sometimes cited in reports. The count below refers **only to listed company groups**. Do not treat this as a city-wise census or as current job vacancies.
+A growing public directory for job seekers. Entries include German groups and separately named Indian operating entities; they are not a count of unique parent groups. Cities are selected reported locations, not exhaustive. This is a partial, source-backed list; individual current operations and links have not all been independently rechecked.
 
-## Directory
+| No. | Company Name | City | Website |
+|---:|---|---|---|
+| 1 | Almamet India | New Delhi | [Website](https://www.almamet-india.com/) |
+| 2 | BASF | Ahmedabad; Dahej; Panoli; Navi Mumbai; Chennai | [Website](https://www.basf.com/in/en/who-we-are/sites-and-contacts) |
+| 3 | BMW India | Gurugram | [Website](https://www.bmw.in/) |
+| 4 | Bosch | Bengaluru | [Website](https://www.bosch.in/) |
+| 5 | Bosch Global Software Technologies | Bengaluru | [Website](https://www.bosch-softwaretechnologies.com/) |
+| 6 | Bosch Rexroth | Sanand | [Website](https://www.boschrexroth.com/en/in/corporate-information/) |
+| 7 | Daimler India Commercial Vehicles | Chennai | [Website](https://www.bharatbenz.com/) |
+| 8 | Deutsche Bank India | Mumbai | [Website](https://www.db.com/) |
+| 9 | DHL Logistics | Mumbai | [Website](https://www.dhl.com/) |
+| 10 | DiaSys Diagnostics India | Navi Mumbai | [Website](https://www.diasys.in/) |
+| 11 | EAC Euro Asia Consulting | Mumbai | [Website](https://www.eac-consulting.de/) |
+| 12 | Mercedes-Benz India | Pune | [Website](https://www.mercedes-benz.co.in/) |
+| 13 | SAP Labs India | Bengaluru | [Website](https://www.sap.com/india/) |
+| 14 | Schaeffler India | Pune; Vadodara; Savli; Talegaon; Shoolagiri | [Website](https://www.schaeffler.co.in/en/company/) |
+| 15 | Siemens | Mumbai | [Website](https://www.siemens.com/in/en.html) |
+| 16 | Škoda Auto Volkswagen India | Pune | [Website](https://www.skoda-vw.co.in/) |
+| 17 | Volkswagen Group Digital Solutions | Pune | [Website](https://www.vwg-digitalsolutions.in/) |
+| 18 | ZEISS India | Bengaluru | [Website](https://www.zeiss.co.in/) |
+| 19 | ZF Commercial Vehicle Control Systems India | Chennai | [Website](https://www.zf.com/) |
 
-| German company group | Verified India location(s) | State | Sector | Official website | Official location evidence |
-|---|---|---|---|---|---|
-| [BASF](https://www.basf.com/in/en/) | Ahmedabad; Dahej (Bharuch district); Panoli (Bharuch district); Navi Mumbai; Chennai | Gujarat; Maharashtra; Tamil Nadu | Chemicals | [basf.com](https://www.basf.com/in/en/) | [BASF sites and contacts](https://www.basf.com/in/en/who-we-are/sites-and-contacts) |
-| [Schaeffler](https://www.schaeffler.co.in/en/company/) | Vadodara (Maneja); Savli; Talegaon (Pune district); Shoolagiri (Krishnagiri district) | Gujarat; Maharashtra; Tamil Nadu | Automotive and industrial technology | [schaeffler.co.in](https://www.schaeffler.co.in/en/company/) | [Manufacturing footprint](https://www.schaeffler.co.in/en/company/manufacturing-footprint/) |
-| [Bosch Rexroth](https://www.boschrexroth.com/en/in/) | Sanand (Ahmedabad district) | Gujarat | Industrial automation and hydraulics | [boschrexroth.com](https://www.boschrexroth.com/en/in/) | [Corporate information](https://www.boschrexroth.com/en/in/corporate-information/) |
+## Sources
 
-**Verified company groups listed: 3.** A company operating in multiple cities appears **once** in this directory.
+- [Company directory with location and website information](https://eazyreach.app/lists/german-companies-in-india)
+- [EU Chambers directory](https://fliphtml5.com/euchambers/jkjm/Members_Directory_2024-25/)
+- [Indian Consulate Frankfurt: national estimate of more than 2,000 active German companies](https://cgifrankfurt.gov.in/pages/Mzc%2C)
 
-## Find jobs
+The national estimate is not the number of entries in this directory. No city ranking can be inferred from this incomplete list.
 
-Visit each company’s official website and select **Careers / Jobs**. A listed city confirms a documented company location, **not** that positions are currently open there. Always check the official job posting and location before applying.
+## Contribute
 
-## Contribute a company
-
-Open an [issue](https://github.com/kdhol/indo-german/issues) or submit a pull request with:
-
-- Legal company/group name and German-parent evidence
-- Indian city, state and nature of presence (office, manufacturing, R&D, etc.)
-- Official company website and **direct official source** supporting the India location
-- Optional official careers link
-
-**Quality rules:** No guessed locations, scraped private member directories, duplicate group names, unverified job listings or fabricated counts. Show a source for each claim. Prefer primary company sources. Preserve original source URLs and check links regularly.
-
-## Data limitations
-
-- This project currently tracks a **verified sample**, not all German businesses in India.
-- **Do not use the number of rows as an estimate of all companies in any city/state.**
-- We do not have a reliable historical time series for a “bar chart race.” Any future videos should identify their source, year and methodology.
-- A German group can have multiple legal subsidiaries or sites. Counting by parent group, subsidiary and facility produces different totals.
-
-## About
-
-Maintained by [kdhol](https://github.com/kdhol) for the community, including readers of [@kishan.dholariya.de](https://www.instagram.com/kishan.dholariya.de/). This repository contains only Markdown/text; no PDF or images are required.
-
-**Disclaimer:** Independent public-interest directory; not affiliated with the listed companies. Company names and brands belong to their owners.
+Submit an issue or pull request with the company name, city, official website and location evidence. Avoid duplicates and unsupported entries. Maintained by [kdhol](https://github.com/kdhol).
