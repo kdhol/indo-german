@@ -1,6 +1,6 @@
 # German Companies in India 🇩🇪 🇮🇳
 
-**Directory entries: 19 | Updated: 23 December 2026**
+**Directory entries: 24 | Updated: 23 December 2026**
 
 A growing public directory for job seekers. Entries include German groups and separately named Indian operating entities; they are not a count of unique parent groups. Cities are selected reported locations, not exhaustive. This is a partial, source-backed list; individual current operations and links have not all been independently rechecked.
 
@@ -17,16 +17,23 @@ A growing public directory for job seekers. Entries include German groups and se
 | 9 | DHL Logistics | Mumbai | [Website](https://www.dhl.com/) |
 | 10 | DiaSys Diagnostics India | Navi Mumbai | [Website](https://www.diasys.in/) |
 | 11 | EAC Euro Asia Consulting | Mumbai | [Website](https://www.eac-consulting.de/) |
-| 12 | Mercedes-Benz India | Pune | [Website](https://www.mercedes-benz.co.in/) |
-| 13 | SAP Labs India | Bengaluru | [Website](https://www.sap.com/india/) |
-| 14 | Schaeffler India | Pune; Vadodara; Savli; Talegaon; Shoolagiri | [Website](https://www.schaeffler.co.in/en/company/) |
-| 15 | Siemens | Mumbai | [Website](https://www.siemens.com/in/en.html) |
-| 16 | Škoda Auto Volkswagen India | Pune | [Website](https://www.skoda-vw.co.in/) |
-| 17 | Volkswagen Group Digital Solutions | Pune | [Website](https://www.vwg-digitalsolutions.in/) |
-| 18 | ZEISS India | Bengaluru | [Website](https://www.zeiss.co.in/) |
-| 19 | ZF Commercial Vehicle Control Systems India | Chennai | [Website](https://www.zf.com/) |
+| 12 | Festo India | Bengaluru; Ahmedabad; Kolkata; Noida; Chennai; Ludhiana; Pune; Coimbatore; Mumbai; Secunderabad | [Website](https://www.festo.com/media/cms/media/mam_upload/IN_Catalog_Process_Automation_2026.pdf#page=24) |
+| 13 | KUKA India | Pune; Gurugram; Chennai | [Website](https://www.kuka.com/en-in/company/kuka-locations) |
+| 14 | Mercedes-Benz India | Pune | [Website](https://www.mercedes-benz.co.in/) |
+| 15 | Phoenix Contact India | Bengaluru; Mumbai; Pune | [Website](https://www.phoenixcontact.com/en-in/contact-us) |
+| 16 | SAP Labs India | Bengaluru | [Website](https://www.sap.com/india/) |
+| 17 | Schaeffler India | Pune; Vadodara; Savli; Talegaon; Shoolagiri | [Website](https://www.schaeffler.co.in/en/company/) |
+| 18 | Siemens | Mumbai | [Website](https://www.siemens.com/in/en.html) |
+| 19 | Škoda Auto Volkswagen India | Pune | [Website](https://www.skoda-vw.co.in/) |
+| 20 | TRUMPF India | Pune | [Website](https://www.trumpf.com/en_IN/company/profile/locations/) |
+| 21 | Volkswagen Group Digital Solutions | Pune | [Website](https://www.vwg-digitalsolutions.in/) |
+| 22 | WILO Mather and Platt Pumps | Pune; Satara; Kolhapur; New Delhi; Vadodara; Chennai; Hyderabad; Bengaluru | [Website](https://wilo.com/in/en/About-Us/Contact-Us/Corporate-Sales-Manufacturing-Locations/) |
+| 23 | ZEISS India | Bengaluru | [Website](https://www.zeiss.co.in/) |
+| 24 | ZF Commercial Vehicle Control Systems India | Chennai | [Website](https://www.zf.com/) |
 
 ## Sources
+
+The five entries added in this update (Festo, KUKA, Phoenix Contact, TRUMPF and WILO) have official company location evidence linked directly in the Website column. KUKA is German-headquartered, not necessarily German-owned. Earlier entries still require independent rechecking.
 
 - [Company directory with location and website information](https://eazyreach.app/lists/german-companies-in-india)
 - [EU Chambers directory](https://fliphtml5.com/euchambers/jkjm/Members_Directory_2024-25/)
