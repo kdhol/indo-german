@@ -6,7 +6,7 @@ A growing public directory for job seekers. Entries include German groups and se
 
 | No. | Company Name | City | Website |
 |---:|---|---|---|
-| 1 | Almamet India | New Delhi | [Website](https://www.almamet-india.com/) |
+| 1 | Almamet India | New Delhi | [Parent company website](https://almamet.com/) |
 | 2 | BASF | Ahmedabad; Dahej; Panoli; Navi Mumbai; Chennai | [Website](https://www.basf.com/in/en/who-we-are/sites-and-contacts) |
 | 3 | BMW India | Gurugram | [Website](https://www.bmw.in/) |
 | 4 | Bosch | Bengaluru | [Website](https://www.bosch.in/) |
