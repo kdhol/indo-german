@@ -1,8 +1,10 @@
 # German Companies in India 🇩🇪 🇮🇳
 
+**2,000+ German companies are active in India.** [Official source: Consulate General of India, Frankfurt (IGCC estimate)](https://cgifrankfurt.gov.in/pages/Mzc%2C)
+
 **Directory entries: 24 | Updated: 23 December 2026**
 
-A growing public directory for job seekers. Entries include German groups and separately named Indian operating entities; they are not a count of unique parent groups. Cities are selected reported locations, not exhaustive. This is a partial, source-backed list; individual current operations and links have not all been independently rechecked.
+Explore German companies and their Indian locations. This growing directory is not exhaustive; entries may include separate operating entities and German-headquartered groups.
 
 | No. | Company Name | City | Website |
 |---:|---|---|---|
@@ -33,18 +35,11 @@ A growing public directory for job seekers. Entries include German groups and se
 
 ## Sources
 
-Company website audit (23 December 2026): all 24 URLs returned HTTP 200 in the audit, including the verified replacement India landing pages for DHL and Festo. This checks accessibility, not every listed city. Siemens may redirect by region.
-
-- [Festo India location evidence](https://www.festo.com/media/cms/media/mam_upload/IN_Catalog_Process_Automation_2026.pdf#page=24)
-
-The five entries added in this update (Festo, KUKA, Phoenix Contact, TRUMPF and WILO) have official company location evidence linked in the Website column or sources below. KUKA is German-headquartered, not necessarily German-owned. Earlier entries still require independent rechecking.
-
-- [Company directory with location and website information](https://eazyreach.app/lists/german-companies-in-india)
+- [Official national estimate — Consulate General of India, Frankfurt](https://cgifrankfurt.gov.in/pages/Mzc%2C)
 - [EU Chambers directory](https://fliphtml5.com/euchambers/jkjm/Members_Directory_2024-25/)
-- [Indian Consulate Frankfurt: national estimate of more than 2,000 active German companies](https://cgifrankfurt.gov.in/pages/Mzc%2C)
-
-The national estimate is not the number of entries in this directory. No city ranking can be inferred from this incomplete list.
+- [Company directory](https://eazyreach.app/lists/german-companies-in-india)
+- [Festo India location reference](https://www.festo.com/media/cms/media/mam_upload/IN_Catalog_Process_Automation_2026.pdf#page=24)
 
 ## Contribute
 
-Submit an issue or pull request with the company name, city, official website and location evidence. Avoid duplicates and unsupported entries. Maintained by [kdhol](https://github.com/kdhol).
+[Suggest a company or correction](https://github.com/kdhol/indo-german/issues).
