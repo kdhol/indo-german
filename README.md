@@ -14,10 +14,10 @@ A growing public directory for job seekers. Entries include German groups and se
 | 6 | Bosch Rexroth | Sanand | [Website](https://www.boschrexroth.com/en/in/corporate-information/) |
 | 7 | Daimler India Commercial Vehicles | Chennai | [Website](https://www.bharatbenz.com/) |
 | 8 | Deutsche Bank India | Mumbai | [Website](https://www.db.com/) |
-| 9 | DHL Logistics | Mumbai | [Website](https://www.dhl.com/) |
+| 9 | DHL Logistics | Mumbai | [Website](https://www.dhl.com/in-en/home.html) |
 | 10 | DiaSys Diagnostics India | Navi Mumbai | [Website](https://www.diasys.in/) |
 | 11 | EAC Euro Asia Consulting | Mumbai | [Website](https://www.eac-consulting.de/) |
-| 12 | Festo India | Bengaluru; Ahmedabad; Kolkata; Noida; Chennai; Ludhiana; Pune; Coimbatore; Mumbai; Secunderabad | [Website](https://www.festo.com/media/cms/media/mam_upload/IN_Catalog_Process_Automation_2026.pdf#page=24) |
+| 12 | Festo India | Bengaluru; Ahmedabad; Kolkata; Noida; Chennai; Ludhiana; Pune; Coimbatore; Mumbai; Secunderabad | [Website](https://www.festo.com/in/en/) |
 | 13 | KUKA India | Pune; Gurugram; Chennai | [Website](https://www.kuka.com/en-in/company/kuka-locations) |
 | 14 | Mercedes-Benz India | Pune | [Website](https://www.mercedes-benz.co.in/) |
 | 15 | Phoenix Contact India | Bengaluru; Mumbai; Pune | [Website](https://www.phoenixcontact.com/en-in/contact-us) |
@@ -33,7 +33,11 @@ A growing public directory for job seekers. Entries include German groups and se
 
 ## Sources
 
-The five entries added in this update (Festo, KUKA, Phoenix Contact, TRUMPF and WILO) have official company location evidence linked directly in the Website column. KUKA is German-headquartered, not necessarily German-owned. Earlier entries still require independent rechecking.
+Company website audit (23 December 2026): all 24 URLs returned HTTP 200 in the audit, including the verified replacement India landing pages for DHL and Festo. This checks accessibility, not every listed city. Siemens may redirect by region.
+
+- [Festo India location evidence](https://www.festo.com/media/cms/media/mam_upload/IN_Catalog_Process_Automation_2026.pdf#page=24)
+
+The five entries added in this update (Festo, KUKA, Phoenix Contact, TRUMPF and WILO) have official company location evidence linked in the Website column or sources below. KUKA is German-headquartered, not necessarily German-owned. Earlier entries still require independent rechecking.
 
 - [Company directory with location and website information](https://eazyreach.app/lists/german-companies-in-india)
 - [EU Chambers directory](https://fliphtml5.com/euchambers/jkjm/Members_Directory_2024-25/)
